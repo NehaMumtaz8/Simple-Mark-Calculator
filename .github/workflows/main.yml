@@ -1,7 +1,9 @@
 name: Continuous Integration
+
 on:[push]
+
 jobs:
   build:
     runs-on:ubuntu-latest
     steps:
-    -run:echo "Continuous Integration successful"
+    - run:echo "Continuous Integration successful"
